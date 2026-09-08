@@ -1,0 +1,10 @@
+[**Taiga for Linux**](https://github.com/Obstinus/taiga/wiki/Home)
+
+- [Getting started](https://github.com/Obstinus/taiga/wiki/Getting-Started)
+- [Installation and build](https://github.com/Obstinus/taiga/wiki/Installation-and-Build)
+- [Accounts and security](https://github.com/Obstinus/taiga/wiki/Accounts-and-Security)
+- [Playback detection](https://github.com/Obstinus/taiga/wiki/Playback-Detection)
+- [Settings and sharing](https://github.com/Obstinus/taiga/wiki/Settings-and-Sharing)
+- [Torrents](https://github.com/Obstinus/taiga/wiki/Torrents)
+- [Troubleshooting](https://github.com/Obstinus/taiga/wiki/Troubleshooting)
+- [Development and testing](https://github.com/Obstinus/taiga/wiki/Development-and-Testing)
